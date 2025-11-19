@@ -1,0 +1,97 @@
+*{
+    outline:none;
+    border:0;
+}
+body{
+    background-color: rgb(235, 193, 235);
+    width: 100%;
+    height: 100vh;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.wrapper{
+    padding:40px;
+    
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.content{
+    background-color: rgb(247, 223, 247);
+    max-width: 420px;
+    padding: 30px 30px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: -10px 10px 0px 1px rgb(145, 132, 146);
+
+}
+.header{
+    display:grid;
+    flex-direction: column;
+    margin-bottom: 50px;
+    
+}
+.team{
+    color:  rgb(78, 17, 136);
+    font-size: 6px;
+       
+}
+#bch{
+    font-weight: bolder;
+    font-size:18px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif'Courier New', Courier, monospace;
+}
+.randomStuff{
+    background-color:  rgb(78, 17, 136);
+    color: bisque;
+    font-weight: bold;
+    text-align: center;
+    font-size: 18px;
+    line-height: 30px;
+    margin-right:5px;
+
+}
+.know{
+    background-color: yellow;
+    font-weight: bold;
+    margin-left: 15px;
+    line-height: 20px;
+    
+}
+.random4{
+    display: flex;
+    gap:10px;
+    justify-content: right;
+    
+    
+}
+.four{
+    color: rgb(78, 17, 136);
+    font-size: 40px;
+}
+
+h3{
+    color:  rgb(78, 17, 136);
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+p{
+    color:rgb(87, 75, 75);
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+.ring{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background-color:rgb(235, 195, 235);
+   box-shadow: 6px -6px 8px 1px rgb(145, 132, 146);
+   margin:5px;
+   padding: 5px;
+}
